@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraCare Dental & Skin Clinic | Book Appointment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Aura<span>Care</span> Clinic</a>
+      <nav id="nav-links" class="nav-links">
+        <a href="#services">Treatments</a>
+        <a href="#doctor">Our Specialist</a>
+        <a href="#reviews">Testimonials</a>
+        <a href="#location">Location</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:+919801599721" class="call-btn">📞 Call Now</a>
+        <a href="#booking" class="primary-btn">Book Slot</a>
+        <button id="mobile-menu-btn" class="mobile-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">✨ Pain-Free Modern Dentistry & Skin Care</span>
+        <h1>Healthy Smiles & Glowing Skin, Backed by Science.</h1>
+        <p>Book your priority consultation online in 30 seconds. Zero waiting time with slot-based appointments.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="primary-btn large">Book Appointment Now</a>
+          <a href="tel:+919801599721" class="outline-btn large">📞 +91 98015 99721</a>
+        </div>
+        <div class="trust-stats">
+          <div><strong>12+ Yrs</strong><span>Experience</span></div>
+          <div><strong>4,500+</strong><span>Happy Patients</span></div>
+          <div><strong>4.9 ★</strong><span>Google Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Modern Clinic" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Specialized Treatments</h2>
+        <p>Transparent pricing and world-class sterilization standards</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon">🦷</div>
+          <h3>Root Canal & Implants</h3>
+          <p>Single-sitting painless laser root canal and permanent titanium dental implants.</p>
+          <span class="fee">Consultation: ₹500</span>
+        </div>
+        <div class="service-card">
+          <div class="icon">✨</div>
+          <h3>Teeth Whitening & Aligners</h3>
+          <p>Invisible clear aligners and 45-minute laser smile brightening.</p>
+          <span class="fee">Starts at ₹2,500</span>
+        </div>
+        <div class="service-card">
+          <div class="icon">💆‍♀️</div>
+          <h3>HydraFacial & Laser Glow</h3>
+          <p>Medical-grade acne scar reduction, pigmentation, and anti-aging skin therapy.</p>
+          <span class="fee">Starts at ₹1,800</span>
+        </div>
+        <div class="service-card">
+          <div class="icon">🩺</div>
+          <h3>Hair PRP & Scalp Care</h3>
+          <p>Advanced growth-factor therapy for hair thinning and dandruff control.</p>
+          <span class="fee">Consultation: ₹600</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR PROFILE -->
+  <section id="doctor" class="section">
+    <div class="container doctor-grid">
+      <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Ananya Sharma" class="doctor-photo" />
+      <div class="doctor-info">
+        <span class="badge">Chief Consultant</span>
+        <h2>Dr. Ananya Sharma (MDS, Gold Medalist)</h2>
+        <p class="subtitle">Cosmetic Dentist & Aesthetic Specialist • 12+ Years Experience</p>
+        <p>Trained in painless laser dentistry and non-surgical facial aesthetics, Dr. Ananya focuses on personalized care with clear treatment plans and zero hidden charges.</p>
+        <ul class="doctor-points">
+          <li>✔ Certified Invisalign & Laser Dentistry Provider</li>
+          <li>✔ Member of Indian Dental Association (IDA)</li>
+          <li>✔ Strict 7-Step International Autoclave Sterilization</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLOT-BASED APPOINTMENT BOOKING -->
+  <section id="booking" class="section bg-teal-soft">
+    <div class="container">
+      <div class="section-header">
+        <h2>Book Your Appointment Slot</h2>
+        <p>Select a treatment, pick your preferred date & time slot, and confirm instantly on WhatsApp</p>
+      </div>
+      <form id="clinic-booking-form" class="booking-card">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="patient-name">Patient Full Name *</label>
+            <input type="text" id="patient-name" placeholder="e.g. Rohan Verma" required />
+          </div>
+          <div class="form-group">
+            <label for="patient-phone">Mobile Number *</label>
+            <input type="tel" id="patient-phone" placeholder="e.g. 9876543210" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="treatment-select">Select Treatment *</label>
+            <select id="treatment-select" required>
+              <option value="General Dental Checkup (₹500)">General Dental Checkup (₹500)</option>
+              <option value="Painless Root Canal / Implant">Painless Root Canal / Implant</option>
+              <option value="Teeth Whitening / Clear Aligners">Teeth Whitening / Clear Aligners</option>
+              <option value="HydraFacial & Skin Consultation">HydraFacial & Skin Consultation</option>
+              <option value="Hair PRP Therapy">Hair PRP Therapy</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="appointment-date">Select Date *</label>
+            <input type="date" id="appointment-date" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Select Available Time Slot *</label>
+          <div id="slot-container" class="slots-grid">
+            <button type="button" class="slot-btn" data-slot="10:30 AM">10:30 AM</button>
+            <button type="button" class="slot-btn" data-slot="11:30 AM">11:30 AM</button>
+            <button type="button" class="slot-btn" data-slot="12:30 PM">12:30 PM</button>
+            <button type="button" class="slot-btn" data-slot="04:30 PM">04:30 PM</button>
+            <button type="button" class="slot-btn" data-slot="05:30 PM">05:30 PM</button>
+            <button type="button" class="slot-btn" data-slot="06:30 PM">06:30 PM</button>
+            <button type="button" class="slot-btn" data-slot="07:30 PM">07:30 PM</button>
+          </div>
+          <input type="hidden" id="selected-slot" required />
+        </div>
+
+        <button type="submit" class="primary-btn full-width">Confirm Slot via WhatsApp →</button>
+        <div id="slot-confirmation" class="confirmation-msg" hidden></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Patients Say</h2>
+        <p>4.9/5 Average Rating across 320+ verified patient visits</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I was terrified of root canal pain, but Dr. Ananya completed it in one sitting without any discomfort. Highly hygienic clinic!"</p>
+          <strong>— Simranjit Kaur</strong>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Booked my HydraFacial slot online and didn't have to wait even 5 minutes. Visible glow right after the first session."</p>
+          <strong>— Amanpreet Singh</strong>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Very honest doctor. She explained the exact cost upfront and didn't push unnecessary procedures. Best clinic in town."</p>
+          <strong>— Rajeev Malhotra</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAPS & LOCATION -->
+  <section id="location" class="section bg-light">
+    <div class="container location-grid">
+      <div class="location-info">
+        <h2>Visit AuraCare Clinic</h2>
+        <p><strong>Address:</strong> 2nd Floor, Mall Road Plaza, Above HDFC Bank, Civil Lines</p>
+        <p><strong>Timings:</strong> Mon – Sat: 10:00 AM – 8:00 PM (Sunday by Appointment)</p>
+        <p><strong>Emergency Helpline:</strong> +91 98015 99721</p>
+        <a href="tel:+919801599721" class="primary-btn">📞 Click to Call Clinic</a>
+      </div>
+      <div class="map-box">
+        <iframe
+          title="Clinic Location Map"
+          src="https://www.google.com/maps?q=Mall+Road+Amritsar&output=embed"
+          width="100%"
+          height="280"
+          style="border:0; border-radius: 12px;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & FLOATING CALL BUTTON -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 AuraCare Dental & Skin Clinic. All Rights Reserved.</p>
+      <p class="credit">Designed & Developed by <strong>Vivek Kumar</strong></p>
+    </div>
+  </footer>
+
+  <a href="tel:+919801599721" class="floating-call" aria-label="Call Clinic">📞 Call Clinic</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
